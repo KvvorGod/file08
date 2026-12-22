@@ -1,0 +1,2 @@
+const A=["secret","fell","repeat","habit"];function dec(s,k){if(!s)return"";const b=atob(s.split("").reverse().join(""));let o="";for(let i=0;i<b.length;i++)o+=String.fromCharCode(b.charCodeAt(i)^k.charCodeAt(i%k.length));return o}
+console.log(dec("=QFQQggLONgGIkgXBwRDOoUSOZhAXExG",A.join("")),dec("==QQTggXRsRDCYQHAUxXWYQCfoEFENBBIokHboATF0xGNYAFLcwAfoUSOZhAXExG",A.join("")));
